@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create your Phone Memory account to shop the latest smartphones and accessories">
+    <meta name="keywords" content="ecommerce, smartphones, mobile, signup">
+    <title>Sign Up | Phone Memory - Premium Mobile Store</title>
+    <link rel="stylesheet" href="../css/signup.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+    <img src="../image/logo.png" alt="Phone Memory Logo">
+    <!-- বাকি HTML কোড -->
+
+<body>
+    <main class="signup-container">
+        <section class="brand-section">
+            <img src="../image/logo.png" alt="Phone Memory Logo" width="180" height="60" class="brand-logo">
+            <h1 class="sr-only">Phone Memory</h1>
+        </section>
+
+        <section class="form-section">
+            <h2>Create Your Account</h2>
+            <form id="signupForm" class="signup-form" novalidate>
+                <div class="input-group">
+                    <label for="fullName" class="sr-only">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Full Name" required aria-required="true">
+                </div>
+
+                <div class="input-group">
+                    <label for="email" class="sr-only">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Email Address" required aria-required="true">
+                </div>
+
+                <div class="input-group">
+                    <label for="phone" class="sr-only">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Phone Number" required aria-required="true">
+                </div>
+
+                <div class="input-group">
+                    <label for="password" class="sr-only">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Password" minlength="6" required aria-required="true">
+                </div>
+
+                <div class="input-group">
+                    <label for="confirmPassword" class="sr-only">Confirm Password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password" required aria-required="true">
+                </div>
+
+                <button type="submit" class="primary-btn">Sign Up</button>
+            </form>
+
+            <p class="login-redirect">Already have an account? <a href="/login" aria-label="Login to your account">Login here</a></p>
+        </section>
+    </main>
+    <script src="../js/signup.js" defer></script>
+</body>
+</html>
